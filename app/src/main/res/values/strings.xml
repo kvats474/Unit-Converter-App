@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="header_title">Unit Converter</string>
+    <string name="label_enter_value">Enter Value:</string>
+    <string name="hint_enter_value">Enter a number</string>
+    <string name="label_select_conversion">Select Conversion:</string>
+    <string name="btn_convert">Convert</string>
+    <string name="label_result">Result:</string>
+    <string name="default_result">--</string>
+
+    <string-array name="conversion_types">
+        <item>Kilometer → Meter</item>
+        <item>Celsius → Fahrenheit</item>
+        <item>Kilogram → Gram</item>
+        <item>Meter → Kilometer</item>
+        <item>Fahrenheit → Celsius</item>
+        <item>Gram → Kilogram</item>
+    </string-array>
+</resources>
